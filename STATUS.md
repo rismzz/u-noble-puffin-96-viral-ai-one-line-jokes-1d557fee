@@ -27,3 +27,9 @@
 - Bundle BELUM dibuat (parent/main agent yang lanjutkan: bundle dengan kit terbaru + --parent-session sesi agen utama + --system-prompt ~/workspace/system/system_prompt.md, lalu kit check).
 
 ## SIAP SUBMIT — menunggu agen utama
+
+
+## SUBMITTED — 2026-12-06 (main agent)
+- Submission 01a2499f-490c-7225-9018-4c6d9fe320e6, stage submitted (accepted for checking).
+- Bundle v1 sha256 ca38942a, kit check 14/14 (reproduces 47.1%, priced 5 rows).
+- Commit HEAD 1d1b245 = remote HEAD.
